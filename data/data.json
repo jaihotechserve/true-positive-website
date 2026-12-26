@@ -1,0 +1,314 @@
+{
+  "brand": {
+    "name": "True Positive",
+    "tagline": "The Silent Witness",
+    "productOf": "A Product of Jaiho AI Media",
+    "parent": "Jaiho AI Media",
+    "developer": "Jaiho TechServe",
+    "email": "jaihoaimedia@gmail.com",
+    "website": "https://true-positive.vercel.app/",
+    "jaihoLinksProfile": "https://jaiholinks.vercel.app/jlp/truepositive.html",
+    "jaihoLinksHome": "https://jaiholinks.vercel.app/",
+    "description": "Independent documentaries, podcasts, journalism, true stories, science, space, AI, and unexplained events \u2014 a product of Jaiho AI Media."
+  },
+  "officialLinks": [
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "handle": "@true-positive",
+      "role": "Full Documentaries & Episodes",
+      "url": "https://www.youtube.com/@true-positive"
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "handle": "@true.positive.7",
+      "role": "Short Reels, Visuals & Behind the Scenes",
+      "url": "https://www.instagram.com/true.positive.7/"
+    },
+    {
+      "id": "threads",
+      "name": "Threads",
+      "handle": "@true.positive.7",
+      "role": "News Notes & Community Discussion",
+      "url": "https://www.threads.com/@true.positive.7"
+    },
+    {
+      "id": "facebook",
+      "name": "Facebook",
+      "handle": "True Positive",
+      "role": "Community Page & Releases",
+      "url": "https://www.facebook.com/people/True-Positive/61588286412927/"
+    },
+    {
+      "id": "jaiholinks",
+      "name": "Jaiho Links",
+      "handle": "jaiholinks.vercel.app/jlp/truepositive.html",
+      "role": "All Official Links Hub",
+      "url": "https://jaiholinks.vercel.app/jlp/truepositive.html"
+    },
+    {
+      "id": "website",
+      "name": "Website",
+      "handle": "true-positive.vercel.app",
+      "role": "Official Web Portal",
+      "url": "https://true-positive.vercel.app/"
+    }
+  ],
+  "topics": [
+    "Documentaries",
+    "Indian Aviation",
+    "True Stories",
+    "Events",
+    "News",
+    "Podcast",
+    "Dark",
+    "Psychological",
+    "Disasters",
+    "Paranormal",
+    "Space",
+    "AI",
+    "Technology",
+    "Science",
+    "Science Gone Wrong",
+    "Multiverse",
+    "Viral",
+    "Inspiration"
+  ],
+  "stories": [
+    {
+      "id": "who-owns-the-sky",
+      "featured": true,
+      "badge": "Latest Documentary",
+      "title": "Who Owns the Sky?",
+      "subtitle": "Inside India's Aviation Boom, Airline Power & the Future of Flying",
+      "topics": [
+        "Documentaries",
+        "Indian Aviation",
+        "News",
+        "Events",
+        "Technology"
+      ],
+      "year": "2026",
+      "duration": "Featured Film",
+      "imageKey": "sky",
+      "image": "assets/images/who-owns-sky.jpg",
+      "summary": "India is one of the fastest-growing aviation markets on earth\u2014yet behind record aircraft orders and gleaming terminals lies a sharper question about competition, airfares, airport privatization, and who truly controls Indian skies.",
+      "highlights": [
+        "Breaks down market share, fleet expansion, and why domestic routes face growing concentration.",
+        "Examines airport infrastructure, slot control, and rising ticket pressures for everyday travelers.",
+        "Separates headlines from grounded data on Indian aviation's next decade."
+      ],
+      "youtubeUrl": "https://www.youtube.com/@true-positive",
+      "youtubeLabel": "Watch Documentary on YouTube",
+      "audio": {
+        "platform": "SoundCloud",
+        "title": "Who Owns the Sky? \u2014 Audio Briefing",
+        "notes": "Listen to the spoken investigation summary or open the SoundCloud track.",
+        "soundcloudUrl": "https://soundcloud.com/",
+        "soundcloudEmbedUrl": ""
+      },
+      "resources": [
+        {
+          "type": "Report",
+          "format": "TXT",
+          "title": "Indian Aviation Research Report",
+          "filename": "true-positive-who-owns-the-sky-report.txt",
+          "url": ""
+        },
+        {
+          "type": "PDF",
+          "format": "PDF",
+          "title": "Executive Brief (PDF)",
+          "filename": "true-positive-who-owns-the-sky.pdf",
+          "url": ""
+        },
+        {
+          "type": "PPT",
+          "format": "Slides Outline",
+          "title": "Presentation Deck Notes (PPT)",
+          "filename": "true-positive-who-owns-the-sky-slides.txt",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "cold-war-surveillance",
+      "badge": "Documentary",
+      "title": "Cold War Surveillance: Dark Truth",
+      "subtitle": "The Man Who Was Watched for 20 Years",
+      "topics": [
+        "Documentaries",
+        "Psychological",
+        "Dark",
+        "True Stories"
+      ],
+      "year": "Cold War",
+      "duration": "15 min",
+      "imageKey": "coldwar",
+      "image": "assets/images/cold-war-surveillance.jpg",
+      "summary": "A real psychological story rooted in documented Cold War civilian monitoring\u2014exploring what two decades of invisible state surveillance does to an ordinary human mind.",
+      "highlights": [
+        "Based on documented Eastern European and former Soviet bloc surveillance archives.",
+        "Traces how constant monitoring reshapes trust, memory, and daily identity."
+      ],
+      "youtubeUrl": "https://youtu.be/dMVjA_2yvOw",
+      "youtubeLabel": "Watch Episode on YouTube",
+      "resources": [
+        {
+          "type": "Report",
+          "format": "TXT",
+          "title": "Case Study Report",
+          "filename": "true-positive-cold-war-surveillance-report.txt",
+          "url": ""
+        },
+        {
+          "type": "PDF",
+          "format": "PDF",
+          "title": "Archival Summary (PDF)",
+          "filename": "true-positive-cold-war-surveillance.pdf",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "dyatlov-pass",
+      "badge": "Unsolved",
+      "title": "The Dyatlov Pass Incident",
+      "subtitle": "Ural Mountains, Russia \u2014 1959",
+      "topics": [
+        "Documentaries",
+        "Dark",
+        "Disasters",
+        "True Stories",
+        "Paranormal"
+      ],
+      "year": "1959",
+      "duration": "12 min",
+      "imageKey": "dyatlov",
+      "image": "assets/images/dyatlov-pass.jpg",
+      "summary": "Nine experienced hikers died in the Ural Mountains in 1959 under circumstances that officially remain unsolved\u2014fueling decades of forensic, meteorological, and paranormal debate.",
+      "highlights": [
+        "Reconstructs the expedition route up Kholat Syakhl and the slashed tent.",
+        "Compares original Soviet inquiry records with modern scientific hypotheses."
+      ],
+      "youtubeUrl": "https://youtu.be/63zFiCwkrAM?si=kSEBvyS33tpnbMSq",
+      "youtubeLabel": "Watch Episode on YouTube",
+      "audio": {
+        "platform": "SoundCloud",
+        "title": "Dyatlov Pass 1959 \u2014 Audio Dossier",
+        "notes": "Spoken timeline briefing of the 1959 expedition and open questions.",
+        "soundcloudUrl": "https://soundcloud.com/",
+        "soundcloudEmbedUrl": ""
+      }
+    },
+    {
+      "id": "dark-truth-cold-war",
+      "badge": "Investigation",
+      "title": "Dark Truth of the Cold War",
+      "subtitle": "Documented Civilian Monitoring in the Eastern Bloc",
+      "topics": [
+        "Documentaries",
+        "Events",
+        "True Stories",
+        "Dark"
+      ],
+      "year": "20th Century",
+      "duration": "13 min",
+      "imageKey": "archives",
+      "image": "assets/images/archives-desk.jpg",
+      "summary": "Inside documented civilian surveillance networks run by intelligence agencies across Eastern Europe and the former Soviet bloc.",
+      "youtubeUrl": "https://youtu.be/qWiL-fQEP3E?si=qRNWiBToQV_gGclg",
+      "youtubeLabel": "Watch Episode on YouTube"
+    },
+    {
+      "id": "operation-dark-storm",
+      "badge": "Podcast",
+      "title": "Operation: Dark Storm",
+      "subtitle": "Declassified Files & Covert Operational Risk",
+      "topics": [
+        "Podcast",
+        "Dark",
+        "Events",
+        "News"
+      ],
+      "year": "Declassified",
+      "duration": "58 min",
+      "imageKey": "studio",
+      "image": "assets/images/podcast-studio.jpg",
+      "summary": "Declassified records trace a covert military operation gone wrong\u2014examining command blind spots and the truth kept out of public view.",
+      "youtubeUrl": "https://www.youtube.com/@true-positive",
+      "audio": {
+        "platform": "SoundCloud",
+        "title": "Operation: Dark Storm \u2014 Podcast Briefing",
+        "notes": "Audio breakdown of the declassified case file and key findings.",
+        "soundcloudUrl": "https://soundcloud.com/",
+        "soundcloudEmbedUrl": ""
+      },
+      "resources": [
+        {
+          "type": "PDF",
+          "format": "PDF",
+          "title": "Declassified Brief (PDF)",
+          "filename": "true-positive-operation-dark-storm.pdf",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "cicada-3301",
+      "badge": "Tech Mystery",
+      "title": "Cicada 3301",
+      "subtitle": "Cryptography, Viral Clues & the Unsolved Liber Primus",
+      "topics": [
+        "Technology",
+        "Viral",
+        "Science",
+        "Dark",
+        "AI"
+      ],
+      "year": "2012",
+      "duration": "52 min",
+      "imageKey": "archives",
+      "image": "assets/images/archives-desk.jpg",
+      "summary": "The internet's most baffling cryptographic puzzle\u2014spanning PGP keys, steganography, physical posters worldwide, and an undeciphered runic book.",
+      "youtubeUrl": "https://www.youtube.com/@true-positive",
+      "resources": [
+        {
+          "type": "Report",
+          "format": "TXT",
+          "title": "Cryptographic Trail Notes",
+          "filename": "true-positive-cicada-3301-report.txt",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "frontier-space-multiverse",
+      "badge": "Science & Space",
+      "title": "Edge of Reality: Space, AI & the Multiverse",
+      "subtitle": "Where Cosmology, Quantum Mechanics & Machine Intelligence Meet",
+      "topics": [
+        "Space",
+        "Multiverse",
+        "Science",
+        "Science Gone Wrong",
+        "AI",
+        "Inspiration"
+      ],
+      "year": "2026",
+      "duration": "Series Desk",
+      "imageKey": "sky",
+      "image": "assets/images/who-owns-sky.jpg",
+      "summary": "From deep-space anomalies and multiverse hypotheses to experiments where science pushed past its safety rails\u2014exploring how human curiosity and AI are redrawing reality.",
+      "youtubeUrl": "https://www.youtube.com/@true-positive",
+      "audio": {
+        "platform": "SoundCloud",
+        "title": "Edge of Reality \u2014 Audio Preview",
+        "notes": "Introduction to True Positive's Space, Science, AI & Multiverse coverage.",
+        "soundcloudUrl": "https://soundcloud.com/",
+        "soundcloudEmbedUrl": ""
+      }
+    }
+  ]
+}
