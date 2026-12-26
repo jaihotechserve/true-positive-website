@@ -99,7 +99,7 @@
         "Examines airport infrastructure, slot control, and rising ticket pressures for everyday travelers.",
         "Separates headlines from grounded data on Indian aviation's next decade."
       ],
-      "youtubeUrl": "https://www.youtube.com/@true-positive",
+      "youtubeUrl": "https://youtu.be/EFF8fWHOV04?si=XhbSiF4zvfwqfGpY",
       "youtubeLabel": "Watch Documentary on YouTube",
       "audio": {
         "platform": "SoundCloud",
@@ -111,24 +111,38 @@
       "resources": [
         {
           "type": "Report",
-          "format": "TXT",
-          "title": "Indian Aviation Research Report",
-          "filename": "true-positive-who-owns-the-sky-report.txt",
-          "url": ""
-        },
-        {
-          "type": "PDF",
           "format": "PDF",
-          "title": "Executive Brief (PDF)",
-          "filename": "true-positive-who-owns-the-sky.pdf",
-          "url": ""
+          "title": "Indian Aviation Research Report",
+          "filename": "who-owns-the-sky/11_एयरलाइंस_बंद_और_सिमटता_आसमान.pdf",
+          "url": "data/who-owns-the-sky/11_एयरलाइंस_बंद_और_सिमटता_आसमान.pdf"
         },
         {
           "type": "PPT",
-          "format": "Slides Outline",
-          "title": "Presentation Deck Notes (PPT)",
-          "filename": "true-positive-who-owns-the-sky-slides.txt",
-          "url": ""
+          "format": "Slides Outline Hindi",
+          "title": "Presentation Deck Notes (PPT) Hindi",
+          "filename": "who-owns-the-sky/भारतीय_उड्डयन_संकट.pptx",
+          "url": "data/who-owns-the-sky/भारतीय_उड्डयन_संकट.pptx"
+        },
+        {
+          "type": "PPT",
+          "format": "Slides Outline English",
+          "title": "Presentation Deck Notes (PPT) English",
+          "filename": "who-owns-the-sky/Rebalancing_Indian_Aviation.pptx",
+          "url": "data/who-owns-the-sky/Rebalancing_Indian_Aviation.pptx"
+        },
+        {
+          "type": "Image",
+          "format": "Image",
+          "title": "Who owns the sky",
+          "filename": "data/who-owns-the-sky/Indian%20Domestic%20Aviation%20Market%20Share.png",
+          "url": "data/who-owns-the-sky/Indian%20Domestic%20Aviation%20Market%20Share.png"
+        },
+        {
+          "type": "HTML",
+          "format": "HTML",
+          "title": "Who Owns the Sky (Hindi HTML)",
+          "filename": "data/who-owns-the-sky/आसमान_किसका_है__—_भारत_का_विमानन_संकट,_कॉर्पोरेट_एकाधिकार_.html",
+          "url": "data/who-owns-the-sky/आसमान_किसका_है__—_भारत_का_विमानन_संकट,_कॉर्पोरेट_एकाधिकार_.html"
         }
       ]
     },
